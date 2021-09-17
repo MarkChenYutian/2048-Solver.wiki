@@ -1,4 +1,4 @@
-Unless necessary, we don't recommend to import third-part module (those packages not in generic Python 3) in the project.
+Generally speaking, we don't recommend import third-part module (those packages not in generic Python 3) in the project.
 
 Since there is only 16 cells in the 2048 game, it should be able to get good benchmark results without GPU acceleration etc. Therefore, try your best using pure Python.
 
